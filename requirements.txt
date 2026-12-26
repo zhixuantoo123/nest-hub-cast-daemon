@@ -1,0 +1,2 @@
+# Core dependency (cryptography and protobuf are provided via Alpine's apk packages in iSH)
+pychromecast>=14.0.0

@@ -1,0 +1,19 @@
+# Secrets & local environment config
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime logs
+*.log
+daemon.log
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
